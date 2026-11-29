@@ -2,10 +2,10 @@
 // @name         copy-notion-page-content-as-markdown
 // @name:en Copy Notion Page Content AS Markdown
 // @name:zh-CN 一键复制 Notion 页面内容为标准 Markdown 格式
-// @namespace    https://github.com/Seven-Steven/tampermonkey-scripts/tree/main/copy-notion-page-content-as-markdown
-// @updateURL https://raw.githubusercontent.com/Seven-Steven/tampermonkey-scripts/main/copy-notion-page-content-as-markdown/copy-notion-page-content-as-markdown.js
-// @downloadURL https://raw.githubusercontent.com/Seven-Steven/tampermonkey-scripts/main/copy-notion-page-content-as-markdown/copy-notion-page-content-as-markdown.js
-// @supportURL https://github.com/Seven-Steven/tampermonkey-scripts/issues
+// @namespace    https://github.com/imliushiqi/tampermonkey-scripts/tree/main/copy-notion-page-content-as-markdown
+// @updateURL https://raw.githubusercontent.com/imliushiqi/tampermonkey-scripts/main/copy-notion-page-content-as-markdown/copy-notion-page-content-as-markdown.js
+// @downloadURL https://raw.githubusercontent.com/imliushiqi/tampermonkey-scripts/main/copy-notion-page-content-as-markdown/copy-notion-page-content-as-markdown.js
+// @supportURL https://github.com/imliushiqi/tampermonkey-scripts/issues
 // @description  一键复制 Notion 页面内容为标准 Markdown 格式。
 // @description:zh-CN  一键复制 Notion 页面内容为标准 Markdown 格式。
 // @description:en Copy Notion Page Content AS Markdown.

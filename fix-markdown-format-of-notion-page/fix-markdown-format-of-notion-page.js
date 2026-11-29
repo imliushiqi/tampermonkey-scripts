@@ -5,7 +5,7 @@
 // @description  修复 Notion Page Content 复制为 Markdown 后的格式错乱问题。
 // @description:zh-CN  修复 Notion Page Content 复制为 Markdown 后的格式错乱问题。
 // @description:en Fix markdown format of notion page after copy action.
-// @namespace    https://github.com/Seven-Steven/tampermonkey-scripts/tree/main/fix-markdown-format-of-notion-page
+// @namespace    https://github.com/imliushiqi/tampermonkey-scripts/tree/main/fix-markdown-format-of-notion-page
 // @version      0.1
 // @license MIT
 // @author       Seven
